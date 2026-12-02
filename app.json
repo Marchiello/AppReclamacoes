@@ -32,6 +32,28 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      "expo-sqlite",
+      "expo-image",
+      [
+        "expo-status-bar",
+        {
+          "hidden": true
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "hidden": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permitir que o app acesse suas fotos para anexar imagens aos pins.",
+          "cameraPermission": "Permitir que o app acesse a câmera para fotografar problemas no mapa.",
+          "microphonePermission": false
+        }
       ]
     ],
     "experiments": {
